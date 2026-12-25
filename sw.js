@@ -1,5 +1,5 @@
 /* ErgoVision public demo. Release number = index.html EV_VERSION = version.json. */
-const VERSION = "2.4.2";
+const VERSION = "2.4.3";
 const CACHE = "ergovision-share-v" + VERSION;
 const PAGE = "./index.html";
 const CORE = ["./suite-bar.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png"];
